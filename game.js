@@ -159,6 +159,7 @@ function effects(g) {
       else out.push({ ...c, year: y + 1 }); });
     if (y === 2 && !ids.includes('pay') && !ids.includes('lease')) out.push({ year: 3, now: { j: -0.3 }, later: { j: 0.3 }, lag: 4, pop: -6, cost: 0, run: 0 });
   });
+  (g.heard || []).forEach((n, y) => { if (n) out.push({ year: y + 1, now: {}, later: {}, lag: 1, pop: Math.min(3, n) * 0.7, cost: 0, run: 0 }); }); // time spent listening
   comboOn(g).forEach(k => out.push({ now: k.now || {}, later: k.later || {}, lag: k.lag || 1, pop: 0, cost: 0, run: 0, year: Math.max(CH[k.a].year, CH[k.b].year) }));
   return out;
 }

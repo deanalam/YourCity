@@ -1,0 +1,22 @@
+<!DOCTYPE html><meta charset=utf-8><link rel=stylesheet href="https://fonts.googleapis.com/css2?family=Anton&family=Abril+Fatface&family=Bebas+Neue&family=Monoton&family=Lobster&family=Playfair+Display:ital,wght@1,900&family=Archivo+Black&display=block">
+<style>*{box-sizing:border-box;margin:0}body{width:2048px;height:2048px;display:grid;grid-template:repeat(4,512px)/repeat(4,512px)}
+div{position:relative;overflow:hidden;padding:34px;display:flex;flex-direction:column;justify-content:space-between;color:#fff;font:400 26px/1.15 'Archivo Black'}
+h1{font-weight:400;line-height:.88}svg{position:absolute;inset:0;width:100%;height:100%}div>*:not(svg){position:relative}</style><body><script>
+const P=[
+['#141013','#e8c46a','Abril Fatface',104,'Sunk<br>Cost','The musical. You already paid, so stay.','<circle cx=390 cy=150 r=220 fill="#5b1420"/><path d="M250 512q60-250 140-250t120 250" fill="#0b0809"/>'],
+['#b01822','#fff','Anton',150,'OUR<br>CITY','Port Margin Tourist Board','<path d="M0 512V330h70v-90h60v60h50V180h80v130h50V120h90v170h50v-60h62v282z" fill="#7d0f17"/>'],
+['#0f4f8a','#fff','Anton',116,'OTTERS<br>AT HOME','Every Saturday, 3 pm','<ellipse cx=350 cy=250 rx=230 ry=150 fill="#1a6cb5"/><ellipse cx=350 cy=250 rx=120 ry=78 fill="none" stroke="#9fd0f5" stroke-width=8 />'],
+['#d9a02c','#1d130a','Lobster',120,'Margin<br>Cola','One more is always worth it','<circle cx=400 cy=360 r=170 fill="#b52a1b"/><circle cx=400 cy=360 r=120 fill="#f2d9a0"/>'],
+['#1b1230','#d9c8ff','Abril Fatface',92,'The Invisible Hand','Live magic. Nightly.','<path d="M260 512V300q0-40 30-40t30 40v-90q0-34 28-34t28 34v-24q0-34 28-34t28 34v40q0-30 26-30t26 30v282z" fill="#5a3fa6"/>'],
+['#c8d9dc','#16323a','Playfair Display',96,'Supply &amp; Demand','A love story','<path d="M60 470Q240 420 460 90M60 90Q240 420 460 470" stroke="#c0392b" stroke-width=16 fill="none"/>'],
+['#101316','#ff6a2b','Bebas Neue',150,'RUSH<br>HOUR','Radio 98.1. You are in it.','<path d="M0 512L190 230h130l192 282z" fill="#262d33"/><path d="M250 300h14v50h-14zM246 390h22v80h-22z" fill="#ffc23a"/>'],
+['#e8e2d2','#8c2018','Bebas Neue',130,'FREE LUNCH<br>DINER','There is no such thing. $9.95','<circle cx=390 cy=390 r=130 fill="#fff"/><circle cx=390 cy=390 r=92 fill="#d9c9a0"/><path d="M330 390q60-70 120 0z" fill="#8c4a1c"/>'],
+['#0b2a22','#9ff0c8','Archivo Black',74,'Port Margin Savings','Interest you can count','<path d="M40 470h60V330h-60zM140 470h60V270h-60zM240 470h60V210h-60zM340 470h60V130h-60z" fill="#1f6b52"/>'],
+['#3a0d12','#ffcf5a','Anton',118,'MORAL<br>HAZARD','The stunt show. We are insured.','<path d="M512 60L300 250h90L250 512 480 300h-90z" fill="#e2452b"/>'],
+['#2f5d3a','#f1ead2','Playfair Display',84,'Tragedy of the Commons','Now playing on every lawn','<path d="M0 400q250-80 512 0v112H0z" fill="#8a9a3c"/><ellipse cx=370 cy=390 rx=80 ry=46 fill="#f5efe0"/><circle cx=446 cy=364 r=28 fill="#2a211c"/>'],
+['#1d3f73','#fff','Bebas Neue',170,'ELASTIC','Jeans that respond to price','<path d="M250 170h210l30 342H390L355 300l-35 212H220z" fill="#4f7db8"/>'],
+['#f0ece1','#111','Abril Fatface',92,'The Ledger','Read it before you sign it','<path d="M60 300h390M60 340h390M60 380h390M60 420h260" stroke="#999" stroke-width=10 />'],
+['#d64a7a','#fff','Lobster',118,'Second<br>Best','Theorem. The perfume.','<rect x=310 y=270 width=140 height=180 rx=18 fill="#ffd3e2"/><rect x=350 y=220 width=60 height=54 fill="#7c1d42"/>'],
+['#090b10','#58e0ff','Monoton',86,'NIGHT MARKET','Clears at midnight','<path d="M0 430h512v82H0z" fill="#14334a"/><circle cx=400 cy=330 r=60 fill="#ff4fa0"/>'],
+['#6d4a2e','#f7e7c8','Abril Fatface',74,'Opportunity Knocks','Once. Then it costs you.','<rect x=290 y=230 width=170 height=290 fill="#2f1c10"/><circle cx=430 cy=390 r=11 fill="#e8c46a"/>']];
+document.body.innerHTML+=P.map(p=>`<div style="background:${p[0]};color:${p[1]}"><svg viewBox="0 0 512 512">${p[6]}</svg><h1 style="font-family:'${p[2]}';font-size:${p[3]}px">${p[4]}</h1><p>${p[5]}</p></div>`).join('')</script>
